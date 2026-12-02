@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**alyxtpt/alyxtpt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Alexander
 
-Here are some ideas to get you started:
+I'm currently pursuing a MSc in Computer Science
+at **NTNU**, Trondheim, Norway.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in software engineering, artificial intelligence,
+and building systems that solve real-world problems.
+
+Currently, I'm part of the Autonomy group at [Ascend NTNU](https://www.ascendntnu.no/), where I work on
+the logic and mission planning behind autonomous drone flight.
+
+## Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,java,cpp,linux,apple,windows,vscode,docker,git,ros"
+      alt="Python, Java, C++, Linux, macOS, Windows, VSCode, Docker, Git, ROS2" />
+</p>
+
+## Currently Learning
+
+- C++ and systems programming
+- Machine learning
+- Software architecture
+
+## Connect with me
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/tpalex-tran/)
